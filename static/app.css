@@ -7,7 +7,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans KR',system-ui,-apple-system,'Malgun Gothic',sans-serif;font-size:14px;line-height:1.5}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard Variable', Pretendard, -apple-system, 'Malgun Gothic', sans-serif;font-size:14px;line-height:1.5}
 a{color:var(--blue)}a:hover{color:#174C86}
 h1,h2,h3{margin:0}
 .wrap{min-height:100vh;display:flex;flex-wrap:wrap}
